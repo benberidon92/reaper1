@@ -1,0 +1,11 @@
+{
+  "name": "glass-sales-coach-browser",
+  "version": "1.0.0",
+  "description": "Two-way voice roleplay coach using Web Speech API",
+  "scripts": {
+    "start": "echo 'Open public/index.html in your browser'",
+    "build": "echo 'No build needed'"
+  },
+  "author": "You",
+  "license": "MIT"
+}
